@@ -27,3 +27,6 @@ Read each `SKILL.md` first. A skill is instructions that run on your computer, s
 - `Use de-slop on this site.`
 
 Made by Henry Chua, Zero Context. MIT licence.
+
+## The guide
+[guide/5-free-claude-design-skills-guide.pdf](guide/5-free-claude-design-skills-guide.pdf): what each skill does, with a prompt for each.
